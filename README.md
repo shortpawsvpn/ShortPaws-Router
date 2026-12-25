@@ -2,7 +2,7 @@
 
 VPN-клиент для домашнего роутера с веб-панелью LuCI и ядром Xray-rust. Добавьте подписку ShortPaws VPN, выберите сервер и режим, затем включите VPN. Работа с подписками других сервисов не гарантируется.
 
-[Актуальный релиз и исходники](https://github.com/pupsinatorvpn/ShortPaws-Router/releases/latest) · [Личный кабинет ShortPaws](https://cabinet.shortpaws.ru)
+[Актуальный релиз и исходники](https://github.com/shortpawsvpn/ShortPaws-Router/releases/latest) · [Личный кабинет ShortPaws](https://cabinet.shortpaws.ru)
 
 ## Интерфейс
 
@@ -19,7 +19,7 @@ VPN-клиент для домашнего роутера с веб-панель
 Подключитесь к роутеру по SSH от root:
 
 ```sh
-wget -O /tmp/shortpaws-router-install.sh https://github.com/pupsinatorvpn/ShortPaws-Router/releases/latest/download/install.sh && sh /tmp/shortpaws-router-install.sh
+wget -O /tmp/shortpaws-router-install.sh https://github.com/shortpawsvpn/ShortPaws-Router/releases/latest/download/install.sh && sh /tmp/shortpaws-router-install.sh
 ```
 
 После установки: **Службы → ShortPaws Router → Серверы**. Вставьте свою ссылку подписки или отдельную ссылку VLESS/Hysteria2 и включите VPN.
@@ -62,7 +62,7 @@ sh /tmp/shortpaws-router-install.sh
 
 ## Совместимость
 
-OpenWrt **24.10 / 25.12**, firewall4 и LuCI; архитектуры **ARM64** и **mipsel_24kc**. x86-64 и ARMv7 не поддерживаются в релизе 0.8.15. Поддержка архитектуры не означает, что каждая модель роутера испытана отдельно. Проверка конкретной версии описана в `QUALIFICATION.md` в [релизе 0.8.15](https://github.com/pupsinatorvpn/ShortPaws-Router/releases/tag/v0.8.15).
+OpenWrt **24.10 / 25.12**, firewall4 и LuCI; архитектуры **ARM64** и **mipsel_24kc**. x86-64 и ARMv7 не поддерживаются в релизе 0.8.15. Поддержка архитектуры не означает, что каждая модель роутера испытана отдельно. Проверка конкретной версии описана в `QUALIFICATION.md` в [релизе 0.8.15](https://github.com/shortpawsvpn/ShortPaws-Router/releases/tag/v0.8.15).
 
 От 128 МБ установленной RAM, рекомендуется 256 МБ. Физические устройства со 128 МБ ещё не испытывались. На малой памяти выбирайте отдельные сервисы вместо больших сводных наборов; безопасные лимиты размера списков сохраняются. Место для атомарного обновления и восстановления проверяет установщик.
 
@@ -124,7 +124,7 @@ sh /usr/lib/pupsinator/uninstall.sh --keep-settings
 
 В **Настройки → Обновления** можно проверить и установить новый опубликованный релиз. Подписка, списки, избранные устройства и постоянный идентификатор роутера сохраняются.
 
-Исполняемые файлы оболочки — обычные shell/ucode/JavaScript: они находятся в `pupsinator-files.tar.gz`. Архив `source.zip` скачивайте из [нужного релиза](https://github.com/pupsinatorvpn/ShortPaws-Router/releases), чтобы исходники и документация соответствовали установленной версии. Конфигурации пользователей, токены и история доменов в релиз не включаются.
+Исполняемые файлы оболочки — обычные shell/ucode/JavaScript: они находятся в `pupsinator-files.tar.gz`. Архив `source.zip` скачивайте из [нужного релиза](https://github.com/shortpawsvpn/ShortPaws-Router/releases), чтобы исходники и документация соответствовали установленной версии. Конфигурации пользователей, токены и история доменов в релиз не включаются.
 
 ## Источники и лицензии
 
